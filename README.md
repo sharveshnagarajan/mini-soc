@@ -126,6 +126,8 @@ nano .env
 ```
 
 ### 3. Start all services
+> **Local honeypot setup:** The public `userdb.txt` is a credential-free template. Configure authorized lab-only login rules locally before starting Cowrie. Do not commit the populated file. The original custom login behavior requires local configuration.
+
 ```bash
 docker-compose up -d
 ```

@@ -1,0 +1,4 @@
+# Cowrie user database - public configuration template
+# No active login rules or credentials are distributed.
+# Configure authorized lab-only entries locally before starting Cowrie.
+# Keep your populated configuration private and never commit it.

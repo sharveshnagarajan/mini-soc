@@ -1,0 +1,6 @@
+.env
+alerts.log
+__pycache__/
+
+/cowrie-logs/
+/results.txt
