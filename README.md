@@ -115,7 +115,7 @@ mini-soc/
 ### 1. Clone the repo
 ```bash
 git clone https://github.com/sharveshnagarajan/mini-soc.git
-cd mini-soc-project
+cd mini-soc
 ```
 
 ### 2. Set up Telegram alerts (optional)
